@@ -1,2 +1,2 @@
 # daikibo-telemetry
-data analytics and interactive Tableau dashboard project
+Data Analytics and Interactive Tableau Dashboard Project
